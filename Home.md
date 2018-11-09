@@ -12,7 +12,7 @@ Follow these steps to start using your badge:
 5. Have Fun!
 
 ## IMPORTANT NOTES:
-* The badge calibrates it's sensors during the boot procedure. So please do NOT touch the connectors or your "controller" during step 3.
+* The badge calibrates its sensors during the boot procedure. So please do NOT touch the connectors or your "controller" during step 3.
 * Make sure there is enough space between the various crocodile clips, their connected "controllers" and any other conductive surfaces.
 
 ## Fun links:
